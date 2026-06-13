@@ -1,0 +1,2 @@
+function mostrarMensagem(){alert('Grande história, grande propósito!');}
+document.getElementById('formContato')?.addEventListener('submit',function(e){e.preventDefault();if(!nome.value||!email.value){erro.innerText='Preencha os campos'}else{alert('Enviado')}});
